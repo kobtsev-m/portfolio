@@ -1,0 +1,99 @@
+{
+  "nav": {
+    "darkMode": "Dark mode",
+    "lightMode": "Light mode",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact",
+    "resume": "CV"
+  },
+  "intro": {
+    "title": "Michael Kobtsev",
+    "subtitle": "Senior Full-Stack Engineer · Tech Lead",
+    "description": "I build AI-powered products end to end: web, mobile, backend, cloud and payments. Python, TypeScript, React, Node.js, LLM agents and tools.",
+    "animate": "Animate"
+  },
+  "about": {
+    "text": "Hi, I'm Michael — a <0>Full-Stack Engineer with 7+ years of commercial experience</0>, including Team Lead and Tech Lead roles.<1></1><1></1>Since 2021 I've worked at <0>Businessware Technologies</0>, an AI software development company, on long-term client projects. I build <0>products with AI inside</0>: LLM agents and tools (OpenAI Agents SDK, MCP, RAG), AI cost control, document and video AI pipelines — and take them from architecture to production, including mobile releases, infrastructure and payments.<1></1><1></1>I'm based in Bangkok, Thailand (UTC+7) and work remotely with international teams. <0>Open to Senior / Tech Lead roles and contract projects.</0>",
+    "technologies": "Skills",
+    "teamManagement": "Team Management"
+  },
+  "projects": {
+    "webSite": "Official Web Site",
+    "openSourceRepository": "Open Source Repository",
+    "readMore": "Read More",
+    "showMore": "Show more",
+    "hide": "Hide",
+    "bf": {
+      "companyName": "Bushfire",
+      "position": "React, Python Full-Stack<0></0>Team Lead",
+      "description": "AI wildfire detection on 50–100 live 360° cameras in California, Australia and Africa, with alerts to emergency services. I led the team (hiring, onboarding, planning, client communication) and was the main contributor to the web app: camera views, detections and a large admin panel on React + GraphQL (AWS AppSync), plus the serverless AWS backend."
+    },
+    "wo": {
+      "companyName": "Destini Takeoff",
+      "position": "Front-End & Python AI<0></0>Team Lead",
+      "description": "Construction takeoff tool with tens of thousands of users — \"AutoCAD in the browser\" with AI detection of walls, doors, windows and rooms. I led the front-end team from the start and the Python AI microservices direction (own CV detection models, queue-based workers): geometry editor, PDF workflows, a YOLO model running in the browser on ONNX Runtime Web, performance tuning for heavy drawings."
+    },
+    "fs": {
+      "companyName": "FirstStep",
+      "position": "React, Node.js Full-Stack developer",
+      "description": "No-code B2B platform (~100 business clients) for training computer-vision models (classification, detection, segmentation) and exporting them as Android apps. I built core pages, dataset upload and training flows, the annotation canvas, authentication and subscriptions."
+    },
+    "ic": {
+      "companyName": "Integral Commodities SA",
+      "position": "React Front-End developer",
+      "description": "Commercial website for an exporter of polymers, fertilizers and sulphur: product and price search, maps, adaptive layout."
+    },
+    "amdb": {
+      "companyName": "AMDB",
+      "position": "Python Full-Stack developer",
+      "description": "Service for the Institute of Cytology and Genetics to store, search and analyse research and experiments."
+    },
+    "present": "present",
+    "inqi": {
+      "companyName": "InQI",
+      "position": "Senior Full-Stack Engineer<0></0>Team Lead",
+      "description": "AEC/GIS platform for site planning with ~10,000 users, now focused on B2B: ArcGIS-based web editor, iOS/Android app, geometry and export services and an AI assistant. I designed the AI spend-control system, worked on the assistant (OpenAI Agents SDK, MCP tools on AWS Lambda, SSE), built Stripe subscriptions with AI credits and shipped 60+ mobile releases."
+    },
+    "aid": {
+      "companyName": "AI Diagnostics",
+      "position": "Node.js, AWS<0></0>Tech Lead",
+      "description": "B2B product for clinics: AI analysis of digital stethoscope recordings. Desktop app with device connection, cloud sync and auto-update. I built the AWS infrastructure and the Node.js backend for storing and syncing device data, with a firmware / app version registry."
+    },
+    "clientProject": "client project",
+    "bw": {
+      "position": "Senior Full-Stack Engineer · Team Lead / Tech Lead",
+      "description": "AI software development company (since 2003) building AI agents, document AI and SaaS products for international clients. I work on long-term client projects, usually two in parallel — the main ones are below.",
+      "other": "Also AI projects for other clients: LLM extraction of purchase orders from email and PDF into ERP (Gemini, FastAPI, Azure), SKU matching with hybrid retrieval and ML ranking (Qdrant, LightGBM), speech-to-clips video pipeline (Whisper, GPT), multi-agent document review with RAG (LangGraph, pgvector)."
+    },
+    "caseStudy": "Read more on Businessware",
+    "news": {
+      "companyName": "ADS Newspapers",
+      "position": "Python, DevOps<0></0>Senior Engineer",
+      "description": "AI pipeline for European regional newspaper publishers that turns static PDF issues into interactive ones: a YOLO model finds ad blocks on each page, Gemini confirms the ad and extracts its URL, and validated links are inserted at the exact coordinates. I built the Python / FastAPI service and the event-driven cloud setup on GCP and S3."
+    }
+  },
+  "contact": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "additionalText": "You can also right directly, using one of following methods:",
+    "send": "Send",
+    "or": "Or"
+  },
+  "errors": {
+    "required": "Required field",
+    "format": "Invalid format"
+  },
+  "preview": {
+    "open": "Open",
+    "openInNewTab": "Open in new tab",
+    "zoomOut": "Zoom out",
+    "zoomIn": "Zoom in",
+    "zoomReset": "Reset zoom",
+    "close": "Close",
+    "loading": "Loading the site…",
+    "officialSite": "Official website",
+    "businesswareSite": "Businessware website"
+  }
+}
