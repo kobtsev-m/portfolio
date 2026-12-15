@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.js": "/portfolio/static/js/main.aa939c05.chunk.js",
-    "main.js.map": "/portfolio/static/js/main.aa939c05.chunk.js.map",
+    "main.js": "/portfolio/static/js/main.60000247.chunk.js",
+    "main.js.map": "/portfolio/static/js/main.60000247.chunk.js.map",
     "runtime-main.js": "/portfolio/static/js/runtime-main.5483d5da.js",
     "runtime-main.js.map": "/portfolio/static/js/runtime-main.5483d5da.js.map",
-    "static/js/2.ef312619.chunk.js": "/portfolio/static/js/2.ef312619.chunk.js",
-    "static/js/2.ef312619.chunk.js.map": "/portfolio/static/js/2.ef312619.chunk.js.map",
+    "static/js/2.15f9030e.chunk.js": "/portfolio/static/js/2.15f9030e.chunk.js",
+    "static/js/2.15f9030e.chunk.js.map": "/portfolio/static/js/2.15f9030e.chunk.js.map",
     "index.html": "/portfolio/index.html",
-    "static/js/2.ef312619.chunk.js.LICENSE.txt": "/portfolio/static/js/2.ef312619.chunk.js.LICENSE.txt",
+    "static/js/2.15f9030e.chunk.js.LICENSE.txt": "/portfolio/static/js/2.15f9030e.chunk.js.LICENSE.txt",
     "static/media/aid-preview.ba35fe18.jpg": "/portfolio/static/media/aid-preview.ba35fe18.jpg",
     "static/media/aid.9976dac7.svg": "/portfolio/static/media/aid.9976dac7.svg",
     "static/media/amdb-preview.dd60c61f.png": "/portfolio/static/media/amdb-preview.dd60c61f.png",
@@ -42,11 +42,12 @@
     "static/media/website-link.5eb025a9.svg": "/portfolio/static/media/website-link.5eb025a9.svg",
     "static/media/whatsapp-link.f15d737e.svg": "/portfolio/static/media/whatsapp-link.f15d737e.svg",
     "static/media/wo-preview.325d8338.png": "/portfolio/static/media/wo-preview.325d8338.png",
-    "static/media/world.1a7da3cd.svg": "/portfolio/static/media/world.1a7da3cd.svg"
+    "static/media/world.1a7da3cd.svg": "/portfolio/static/media/world.1a7da3cd.svg",
+    "static/media/x-circle.b33d9c5a.svg": "/portfolio/static/media/x-circle.b33d9c5a.svg"
   },
   "entrypoints": [
     "static/js/runtime-main.5483d5da.js",
-    "static/js/2.ef312619.chunk.js",
-    "static/js/main.aa939c05.chunk.js"
+    "static/js/2.15f9030e.chunk.js",
+    "static/js/main.60000247.chunk.js"
   ]
 }
